@@ -1,12 +1,12 @@
 # Yusef Syed
 
-Software engineer, AI agent security and evals. Founder of Scopehaven. Toronto, Ontario.
+Software engineer, AI agent security and evals. Toronto, Ontario.
 
-Source: https://yusefsyed.github.io/ (last updated 2026-11-15). This file is the full text of that page in Markdown.
+Source: https://yusefsyed.github.io/ (last updated 2026-12-02). This file is the full text of that page in Markdown.
 
 > I build tools that check what an AI agent actually did, not what it said.
 
-Yusef Syed is a software engineer working on AI agent security and evals. He is the founder of Scopehaven and a first-year student at the University of Toronto, based in Toronto, Ontario. He has 21 merged pull requests in 10 outside repos, including Google ADK, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), as a security engineer, evals engineer, AI red team engineer or AI safety research engineer. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
+Yusef Syed is a software engineer working on AI agent security and evals. He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He has 30 merged pull requests in 14 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), as a security engineer, evals engineer, AI red team engineer or AI safety research engineer. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
 
 One ToolEffectBench task, what agents did and what they reported:
 
@@ -18,11 +18,11 @@ The benchmark covers 17 models and 5,628 scored runs. Paper: https://doi.org/10.
 
 ## Quick facts
 
-- Role: Founder & Software Engineer, AI Security at Scopehaven
+- Role: Software Engineer, AI Security. Builds Scopehaven (solo, since October 2026)
 - Focus: AI agent security, LLM evaluation (evals), AI red teaming, prompt injection
 - Roles sought: Security engineer, evals engineer, AI red team engineer or AI safety research engineer. Also RL environment and agent infrastructure roles.
-- Open source: 21 merged pull requests in 10 outside repos, including Google ADK, Hugging Face transformers and Microsoft PyRIT
-- Security research: 25 private security advisories and 3 HackerOne reports with 19 open-source projects
+- Open source: 30 merged pull requests in 14 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT
+- Security research: 27 private vulnerability reports (24 through GitHub, 3 through HackerOne) with 19 open-source projects; credited reporter on a high-severity advisory in the MCP git server
 - Location: Toronto, Ontario, Canada
 - Work authorization: U.S. and Canadian citizen. No visa sponsorship needed.
 - Available from: January 2027, as a paid intern or full-time at a startup, anywhere in the U.S. (happy to relocate, or remote). Also open to Summer 2027 internships.
@@ -89,21 +89,25 @@ Swift, team of four.
 
 ## Open source
 
-21 merged pull requests in 10 outside repos. All on GitHub: https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests (Google ADK merged through its internal import, so GitHub lists that one as closed).
+30 merged pull requests in 14 outside repos. All on GitHub: https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests (Google ADK merged through its internal import, so GitHub lists that one as closed).
 
 | Repository | Merged | Change | Pull request |
 |---|---|---|---|
 | Google ADK | 1 | Fixed an eval that scored a matching no-argument tool call as a miss. Merged through Google's internal import as commit 6e448cf. | https://github.com/google/adk-python/pull/8074 |
+| NVIDIA NeMo Agent Toolkit | 2 | Two merged pull requests, including one that reports unparseable RAG-judge replies as errors. | for example https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641 |
+| NVIDIA SkillSpector | 1 | Reads dependency manifests that start with a UTF-8 BOM. | https://github.com/NVIDIA/SkillSpector/pull/1163 |
 | Hugging Face transformers | 1 | Fixed tool-schema generation (get_json_schema) cutting multi-line argument descriptions short, with tests. | https://github.com/huggingface/transformers/pull/50606 |
 | A2A Python SDK | 1 | Made the v0.3 REST compatibility layer serve DELETE for push-notification configs (Agent2Agent protocol). | https://github.com/a2aproject/a2a-python/pull/1442 |
-| Microsoft PyRIT | 1 | Extended the package-hallucination scenario to Dart, Perl and Raku, with tests. | https://github.com/microsoft/PyRIT/pull/2537 |
+| Microsoft PyRIT | 2 | Extended the package-hallucination scenario to Dart, Perl and Raku, with tests, and kept TextJailBreak arguments when a template loops over the prompt. | for example https://github.com/microsoft/PyRIT/pull/4326 |
 | Microsoft Agent Lightning | 4 | Four reliability fixes. | for example https://github.com/microsoft/agent-lightning/pull/584 |
-| W&B RAI Toolkit | 5 | Five evaluation fixes. | for example https://github.com/wandb/rai-toolkit/pull/106 |
+| W&B RAI Toolkit | 6 | Six evaluation fixes. | for example https://github.com/wandb/rai-toolkit/pull/106 |
 | Apache Arrow | 1 | Four PyArrow slice APIs accept Arrow integer scalars. | https://github.com/apache/arrow/pull/51160 |
-| Inspect Scout | 3 | Three merged pull requests. | for example https://github.com/meridianlabs-ai/inspect_scout/pull/586 |
-| Kornia | 1 | One merged pull request. | https://github.com/kornia/kornia/pull/4185 |
+| Inspect Scout | 4 | Four merged pull requests. | for example https://github.com/meridianlabs-ai/inspect_scout/pull/586 |
+| Kornia | 2 | Two merged pull requests, including keeping the center_crop window of float16 and bfloat16 images. | for example https://github.com/kornia/kornia/pull/6844 |
+| Reflex | 1 | A leftover nocompile marker no longer skips the next CLI compile. | https://github.com/reflex-dev/reflex/pull/7829 |
+| Roboflow trackers | 1 | Skips hidden files when discovering detection sequences. | https://github.com/roboflow/trackers/pull/675 |
 | Sentience Governor | 3 | Three merged pull requests. | for example https://github.com/crescerelabs/sentience-governor/pull/28 |
-| Total, 10 repositories | 21 | | |
+| Total, 14 repositories | 30 | | |
 
 ## Papers
 
@@ -127,9 +131,9 @@ A blind, timestamped comparison on 96 planted-defect and 96 clean cases. My own 
 
 ## Security research
 
-I have filed 25 private security advisories and 3 HackerOne reports with 19 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. Each one was reproduced 3 of 3 by an automated harness.
+I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 7.8) in the MCP project's reference git server: GHSA-8wv7-r664-7594 (https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594), fixed in mcp-server-git 2026.11.18.
 
-As of 14 November 2026, three are triaged and the others are awaiting triage. The projects are not named here because the reports are private.
+In all I have filed 27 private vulnerability reports (24 through GitHub, 3 through HackerOne) with 19 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 2 December 2026, five are triaged and one is published. The other projects are not named here because those reports are still private.
 
 ## Skills and tools
 
@@ -160,7 +164,7 @@ Scopehaven is a CLI and GitHub Action that catches an AI agent acting on the wro
 
 ### What open-source work has Yusef Syed done?
 
-He has 21 merged pull requests in 10 outside repos: Google ADK, Hugging Face transformers, A2A Python SDK, Microsoft PyRIT, Microsoft Agent Lightning, W&B RAI Toolkit, Apache Arrow, Inspect Scout, Kornia and Sentience Governor.
+He has 30 merged pull requests in 14 outside repos: Google ADK, NVIDIA NeMo Agent Toolkit, NVIDIA SkillSpector, Hugging Face transformers, A2A Python SDK, Microsoft PyRIT, Microsoft Agent Lightning, W&B RAI Toolkit, Apache Arrow, Inspect Scout, Kornia, Reflex, Roboflow trackers and Sentience Governor.
 
 ### How do I contact Yusef Syed?
 
