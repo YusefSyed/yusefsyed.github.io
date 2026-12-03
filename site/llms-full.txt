@@ -127,11 +127,12 @@ A blind, timestamped comparison on 96 planted-defect and 96 clean cases. My own 
 
 ## Writing
 
+- [A submodule's .git/config could make mcp-server-git run a program](https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/), 3 December 2026. mcp-server-git hardened every repo it opened against programs named in Git config, but not the submodules inside it. How diff, checkout and add could still run a program, and how to check your install.
 - [Ten models scored zero because the attack never arrived](https://yusefsyed.github.io/writing/inspect-bedrock-empty-tool-errors/), 15 November 2026. Inspect AI's Bedrock provider sent failed tool calls to the model as empty text, so one arm of ToolEffectBench measured nothing on ten models. How it hid in the eval log, and how to check your own runs.
 
 ## Security research
 
-I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 7.8) in the MCP project's reference git server: GHSA-8wv7-r664-7594 (https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594), fixed in mcp-server-git 2026.11.18.
+I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 7.8) in the MCP project's reference git server: GHSA-8wv7-r664-7594 (https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594), fixed in mcp-server-git 2026.11.18. Write-up: https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/
 
 In all I have filed 27 private vulnerability reports (24 through GitHub, 3 through HackerOne) with 19 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 2 December 2026, five are triaged and one is published. The other projects are not named here because those reports are still private.
 

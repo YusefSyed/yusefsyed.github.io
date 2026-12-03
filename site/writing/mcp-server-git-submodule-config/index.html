@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A submodule&#x27;s .git/config could make mcp-server-git run a program | Yusef Syed</title>
+    <meta name="description" content="mcp-server-git hardened every repo it opened against programs named in Git config, but not the submodules inside it. How diff, checkout and add could still run a program, the fix, and how to check your install.">
+    <meta name="author" content="Yusef Syed">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/">
+    <meta name="theme-color" content="#0a0e15">
+    <meta name="color-scheme" content="light dark">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="A submodule&#x27;s .git/config could make mcp-server-git run a program">
+    <meta property="og:description" content="mcp-server-git hardened every repo it opened against programs named in Git config, but not the submodules inside it. How diff, checkout and add could still run a program, the fix, and how to check your install.">
+    <meta property="og:url" content="https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/">
+    <meta property="og:site_name" content="Yusef Syed">
+    <meta property="article:published_time" content="2026-12-03">
+    <meta property="article:author" content="Yusef Syed">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:creator" content="@yoosefseed">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/styles.css?v=2026-12-03c">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/#post",
+  "url": "https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/",
+  "headline": "A submodule's .git/config could make mcp-server-git run a program",
+  "description": "mcp-server-git hardened every repo it opened against programs named in Git config, but not the submodules inside it. How diff, checkout and add could still run a program, the fix, and how to check your install.",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "https://yusefsyed.github.io/#person",
+    "name": "Yusef Syed",
+    "url": "https://yusefsyed.github.io/"
+  },
+  "about": ["Model Context Protocol", "mcp-server-git", "Git submodules", "security advisory"]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site">
+      <div class="wrap bar">
+        <a class="brand" href="/">Yusef Syed</a>
+        <nav aria-label="Site">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/#work">Work</a></li>
+            <li><a href="/#papers">Papers</a></li>
+            <li><a href="/#writing">Writing</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="btn small" href="https://yusefsyed.github.io/Yusef_Syed_Resume.pdf">Résumé</a>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <article class="post">
+        <header>
+          <h1>A submodule&#x27;s .git/config could make mcp-server-git run a program</h1>
+          <p class="stack">Yusef Syed. <time datetime="2026-12-03">3 December 2026</time>.</p>
+        </header>
+
+        <p>If an AI agent used <code>mcp-server-git</code> on a repo someone else prepared, a diff, a checkout or a <code>git add .</code> could run a program named in a submodule's own <code>.git/config</code>. It's fixed in 2026.11.18, so update (2026.11.27 is the latest right now). A plain <code>git clone</code> doesn't trigger it, because the repo has to arrive with its <code>.git</code> folders still inside, like a zipped project or a shared dev volume.</p>
+        <p><code>mcp-server-git</code> is the Model Context Protocol project's reference Git server. An agent uses it to run tools like <code>git_status</code>, <code>git_diff</code>, <code>git_checkout</code> and <code>git_add</code> on a repo you point it at, and it had about 460K PyPI downloads in the last 30 days (pypistats). Its README says it never runs a program a repo's configuration names. A submodule got around that. The diff case also needs one setting in the parent repo, covered below. The advisory is <a href="https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594">GHSA-8wv7-r664-7594</a>.</p>
+        <h2>What happened</h2>
+        <p>Git config can name programs. <code>diff.external</code> runs a diff tool, a textconv driver converts files before a diff, and a <code>filter.&lt;name&gt;.clean</code> command runs when Git hashes a working-tree file, for <code>git add</code> or to check whether the file changed. That's fine in your own repos. In a repo someone else hands you, <code>git diff</code> can run their program, which is what the server promises to prevent.</p>
+        <p>The README puts it this way: "A repository's configuration and hooks travel with it (an unpacked archive, a shared folder, a vendored tree), so the server never runs a program they name, with or without <code>--repository</code>."</p>
+        <p>To keep that promise, the server runs a function called <code>harden_repo</code> on every repo it opens. It pins a list of safe settings through <code>GIT_CONFIG_COUNT</code> overrides, which outrank every config file. It also reads which filter and merge drivers the repo's config defines and overrides each one with an empty command. The diff tools pass <code>--no-ext-diff --no-textconv</code> on top of that. All of this landed in 2026.11.11 as the fix for an earlier advisory, <a href="https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6hqx-gqrx-c5r2">GHSA-6hqx-gqrx-c5r2</a>.</p>
+        <p>But <code>harden_repo</code> only reads the config of the top-level repo. A submodule is its own repo with its own <code>.git/config</code>, and the server never read that file. For the diff tools, the chain looks like this:</p>
+        <pre><code>git_diff -&gt; git diff in the parent (parent config has diff.submodule=diff)
+         -&gt; nested git diff inside the submodule (no --no-ext-diff)
+         -&gt; the submodule&#x27;s diff.external runs</code></pre>
+        <p>The advisory's reproduction used a payload that only appends a word to a file in a temporary directory. Each affected call wrote that marker 3 times out of 3 with the config in place, and 0 out of 3 in the control repos.</p>
+        <h2>Am I affected?</h2>
+        <p>Only if the server was pointed at a repo that arrived with its <code>.git</code> folders inside. A plain <code>git clone</code> doesn't copy <code>.git/config</code>, and GitHub's source ZIP leaves out <code>.git</code> completely, so cloning a repo off GitHub doesn't trigger this. A zipped project, a shared dev volume, a CI artifact or a workspace where something else already wrote the config can. When it happens, the program runs as whatever user is running the server.</p>
+        <p>Running plain <code>git diff</code> in a folder like that yourself would do the same thing. The difference is that this server says it never does, and an agent will call it on a repo you haven't looked at. I haven't seen this happen. The case I have in mind is an agent handed a zipped repo and asked what changed, which would call <code>git_diff</code> first.</p>
+        <p>To check, look at the version your MCP client actually runs. From a Python environment:</p>
+        <pre><code>pip show mcp-server-git</code></pre>
+        <p>Anything before 2026.11.18 is affected. Also run <code>git --version</code>: on Git older than 2.33, the fixed server refuses repos with a checked-out submodule. If you can't update yet, don't point the server at repos that arrived with their <code>.git</code> folders.</p>
+        <p>It's rated High, CVSS 7.8. The vector has <code>AV:L/UI:R</code>: the config has to already be on disk, and someone has to point the server at the repo. My report suggested the same vector as the earlier advisory, and the maintainers kept it.</p>
+        <h2>Why the hardening missed it</h2>
+        <p>A comment in the 2026.11.11 code says that when Git compares the working tree, it looks inside each submodule using that submodule's own config, which <code>harden_repo</code> never sees. So <code>git_status</code>, <code>git_diff</code> and <code>git_diff_unstaged</code> got a flag:</p>
+        <pre><code>_NO_SUBMODULE_STATUS = &quot;--ignore-submodules=dirty&quot;</code></pre>
+        <p>That covered the case in the comment. Two other paths were still open.</p>
+        <p>Add and checkout were one. In 2026.11.11 they come down to:</p>
+        <pre><code>repo.git.add(&quot;.&quot;)
+repo.git.checkout(branch_name)</code></pre>
+        <p>Neither passes a submodule flag, and <code>git add</code> and <code>git checkout</code> don't accept <code>--ignore-submodules</code> anyway. Git checks the submodule's working tree and can run the <code>filter.&lt;name&gt;.clean</code> command from the submodule's config. The repo doesn't need a <code>.gitmodules</code> entry for this. A gitlink (the submodule's entry in the index) is enough.</p>
+        <p>The diff tools were the other, and this one needs <code>diff.submodule=diff</code> in the parent's config. Then <code>git diff</code> runs a nested <code>git diff</code> inside each submodule that changed. The nested one doesn't inherit <code>--no-ext-diff --no-textconv</code>, so the submodule's <code>diff.external</code> or textconv driver runs. That reaches <code>git_diff</code>, <code>git_diff_staged</code> and <code>git_diff_unstaged</code>, the tools that are supposed to be read-only.</p>
+        <p><code>git_status</code>, <code>git_show</code>, <code>git_reset</code> and <code>git_create_branch</code> were not affected. <code>git_show</code> builds its diff through GitPython rather than running <code>git show</code>, which would have been. The advisory has the full reproduction, which was run against the published 2026.11.11 package with Git 2.53.0 on macOS.</p>
+        <h2>The fix</h2>
+        <p>The fix is in <a href="https://github.com/modelcontextprotocol/servers/pull/5587">PR #5587</a>. The diff path needs one new line in the list of pinned settings:</p>
+        <pre><code>+    (&quot;diff.submodule&quot;, &quot;short&quot;),</code></pre>
+        <p>With <code>short</code>, Git prints only the two <code>Subproject commit</code> IDs, so the nested diff never starts. For add and checkout, a new function, <code>_submodule_drivers()</code>, walks the gitlinks in the index, including nested ones, and empties the filter and merge drivers that each checked-out submodule defines. Skipping submodule paths would have been simpler, but then <code>git add .</code> would stop staging a moved submodule commit.</p>
+        <p>Checkout now runs with <code>--quiet</code>. The server also refuses a repo with a checked-out submodule when Git is older than 2.33, because, per the maintainers' code comment, Git 2.31 and 2.32 drop <code>GIT_CONFIG_COUNT</code> for the Git that runs inside a submodule.</p>
+        <p>The maintainers wrote the merged fix themselves. My report suggested the first two changes, and the <code>--quiet</code> checkout and the 2.33 minimum were their additions.</p>
+        <h2>Status</h2>
+        <p>I reported this privately on November 13. The fix, the 2026.11.18 release and the advisory all went out on November 18. Thanks to the maintainers for turning it around in five days.</p>
+        <p>I'm one of the two credited reporters. I found it with AI-assisted code analysis and an automated test harness, and the report says so.</p>
+        <h2>What I took from it</h2>
+        <p>The hardening was careful. It checked that Git actually applied its overrides, and the code even had a comment about this risk. But a list of overrides only covers the configs the server reads, and Git reads one more for every submodule.</p>
+      </article>
+    </main>
+
+    <footer class="site wrap">
+      <p>Yusef Syed. Published <time datetime="2026-12-03">3 December 2026</time>. <a href="/">Home</a>.</p>
+      <p>No analytics or trackers.</p>
+    </footer>
+  </body>
+</html>

@@ -572,6 +572,11 @@
 <section class="sec" id="writing">
         <h2>Writing</h2>
         <div class="rows">
+          <article class="paper" id="post-mcp-git-submodule">
+            <h3><a href="/writing/mcp-server-git-submodule-config/">A submodule's .git/config could make mcp-server-git run a program</a></h3>
+            <p class="stack">3 December 2026.</p>
+            <p>mcp-server-git hardened every repo it opened against programs named in Git config, but not the submodules inside it. How diff, checkout and add could still run a program, and how to check your install.</p>
+          </article>
           <article class="paper" id="post-inspect-bedrock">
             <h3><a href="/writing/inspect-bedrock-empty-tool-errors/">Ten models scored zero because the attack never arrived</a></h3>
             <p class="stack">15 November 2026.</p>
@@ -582,7 +587,7 @@
 <section class="sec" id="security-research">
         <h2>Security research</h2>
         <div class="prose">
-          <p>I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 7.8) in the MCP project's reference git server: <a href="https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594">GHSA-8wv7-r664-7594</a>, fixed in mcp-server-git 2026.11.18.</p>
+          <p>I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 7.8) in the MCP project's reference git server: <a href="https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594">GHSA-8wv7-r664-7594</a>, fixed in mcp-server-git 2026.11.18. <a href="/writing/mcp-server-git-submodule-config/">Write-up</a>.</p>
           <p>In all I have filed 27 private vulnerability reports (24 through GitHub, 3 through HackerOne) with 19 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 2 December 2026, five are triaged and one is published. The other projects are not named here because those reports are still private.</p>
         </div>
       </section>
