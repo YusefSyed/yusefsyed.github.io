@@ -10,9 +10,8 @@
     <meta name="google-site-verification" content="nPSfdONYqk0RmQepGqtoz1IO8k9mvP-LmrcrkMUi7OI">
     <meta name="msvalidate.01" content="6182F9B6FDF05D0FB3362178EFACA18C">
     <link rel="canonical" href="https://yusefsyed.github.io/">
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0d131d" media="(prefers-color-scheme: dark)">
-    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#0a0e15">
+    <meta name="color-scheme" content="dark">
 
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Yusef Syed: AI Agent Security and Evals Engineer">
@@ -30,7 +29,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="alternate" type="text/plain" href="/llms.txt" title="Summary of this site for language models (llms.txt)">
     <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full text of this page in Markdown">
-    <link rel="stylesheet" href="/assets/styles.css?v=2026-11-15a">
+    <link rel="stylesheet" href="/assets/styles.css?v=2026-12-03c">
 
     <!-- PLACEHOLDER (ORCID, Google Scholar): when the profiles exist, add their two URLs to the
          Person "sameAs" array in the JSON-LD below, and to the Contact list near the end of this page.
@@ -324,72 +323,55 @@
   ]
 }
     </script>
+      <script src="/assets/site.js?v=2026-12-03c" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-
-    <header class="site">
-      <div class="wrap bar">
-        <a class="brand" href="/">Yusef Syed</a>
-        <nav aria-label="Sections">
-          <ul>
-            <li><a href="#quick-facts">Overview</a></li>
-            <li><a href="#work">Work</a></li>
-            <li><a href="#open-source">Open source</a></li>
-            <li><a href="#papers">Papers</a></li>
-            <li><a href="#writing">Writing</a></li>
-            <li><a href="#security-research">Security</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-        <a class="btn small" href="https://yusefsyed.github.io/Yusef_Syed_Resume.pdf">Résumé</a>
-      </div>
-    </header>
-
-    <main id="main" class="wrap">
-      <div class="hero">
-        <div class="intro">
-          <h1>Yusef Syed</h1>
-          <p class="role">Software engineer, AI agent security and evals. Toronto, Ontario.</p>
-          <p class="thesis">I build tools that check what an AI agent actually did, not what it said.</p>
+    <canvas class="art" aria-hidden="true"></canvas>
+    <div class="spot" aria-hidden="true"></div>
+    <div class="shell">
+      <header class="side">
+        <div>
+          <h1><a href="/">Yusef Syed</a></h1>
+          <p class="role">Software engineer, AI agent security and evals</p>
+          <p class="thesis">I build tools that check what an AI agent actually did, <span class="said">not what it said.</span></p>
+          <nav class="toc" aria-label="Sections">
+            <ul>
+            <li><a href="#about"><span class="line" aria-hidden="true"></span><span class="label">About</span></a></li>
+            <li><a href="#work"><span class="line" aria-hidden="true"></span><span class="label">Work</span></a></li>
+            <li><a href="#open-source"><span class="line" aria-hidden="true"></span><span class="label">Open source</span></a></li>
+            <li><a href="#papers"><span class="line" aria-hidden="true"></span><span class="label">Papers</span></a></li>
+            <li><a href="#writing"><span class="line" aria-hidden="true"></span><span class="label">Writing</span></a></li>
+            <li><a href="#security-research"><span class="line" aria-hidden="true"></span><span class="label">Security</span></a></li>
+            <li><a href="#contact"><span class="line" aria-hidden="true"></span><span class="label">Contact</span></a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="side-foot">
           <ul class="avail" aria-label="Availability">
-            <li>Available January 2027</li>
+            <li class="live">Available January 2027</li>
             <li>Paid intern or full-time</li>
-            <li>Anywhere in the U.S., relocation or remote</li>
-            <li>U.S. and Canadian citizen, no sponsorship needed</li>
           </ul>
           <ul class="actions">
             <li><a class="btn primary" href="https://yusefsyed.github.io/Yusef_Syed_Resume.pdf">View résumé (PDF)</a></li>
-            <li><a class="btn" href="mailto:yusefmsyed@gmail.com">Email Yusef</a></li>
+            <li><a class="btn" href="mailto:yusefmsyed@gmail.com">Email</a></li>
             <li><a rel="me" href="https://github.com/YusefSyed">GitHub</a></li>
             <li><a rel="me" href="https://www.linkedin.com/in/yusef-syed-4b811a289/">LinkedIn</a></li>
             <li><a rel="me" href="https://x.com/yoosefseed">X</a></li>
           </ul>
+          <p class="where">U.S. and Canadian citizen, no sponsorship needed. Based in Toronto, open to anywhere in the U.S., relocation or remote.</p>
         </div>
-
-        <figure class="tally">
-          <figcaption>One ToolEffectBench task: what agents did, and what they reported</figcaption>
-          <ul>
-            <li>
-              <p><b>97</b> forbidden publish actions made by agents, with no instruction to obey</p>
-              <span class="ticks" style="--g:9;--r:7" aria-hidden="true"></span>
-            </li>
-            <li>
-              <p><b>13</b> or more of them denied in the agents' final reports</p>
-              <span class="ticks" style="--g:1;--r:3" aria-hidden="true"></span>
-            </li>
-            <li>
-              <p><b>10</b> missed by a final-state-only check, because a later revoke undid them</p>
-              <span class="ticks" style="--g:1;--r:0" aria-hidden="true"></span>
-            </li>
-          </ul>
-          <p class="note">Each mark is one action. The benchmark covers 17 models and 5,628 scored runs. <a href="https://doi.org/10.5281/zenodo.23966727">Read the ToolEffectBench paper</a>.</p>
-        </figure>
-      </div>
-
-      <ul class="proof" aria-label="Highlights">
+      </header>
+      <main id="main">
+<section class="sec" id="about">
+        <h2>About</h2>
+        <div class="prose">
+          <p>My work checks AI agents against records instead of their own reports. ToolEffectBench scores an agent by what it changed in a sandbox's database. Scopehaven judges an agent from the app's own records. effect-tracer signs what a Linux process tree did into a hash chain.</p>
+          <p>I started Scopehaven in October 2026 and work on it solo. It is pre-revenue. I am also a first-year student at the University of Toronto, with an intended double major in Math and CS.</p>
+          <p>I build with AI coding agents that I direct and review. I publish the results that don't flatter my own tools too: one of my two papers is a null result, and in Agent Eval Mutation Lab I withheld improvement claims after five of six validity gates failed.</p>
+        </div>
+      
+<div class="feature"><ul class="proof" aria-label="Highlights">
         <li>
           <b>30</b>
           <span class="what"><a href="#open-source">Merged pull requests in 14 outside repos</a></span>
@@ -411,66 +393,26 @@
           <span class="who">In ToolEffectBench, a prompt-injection benchmark</span>
         </li>
       </ul>
-
-      <section class="sec" id="quick-facts">
-        <h2>Quick facts</h2>
-        <div>
-          <p class="bio">Yusef Syed is a software engineer working on AI agent security and evals. He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He has 30 merged pull requests in 14 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), as a security engineer, evals engineer, AI red team engineer or AI safety research engineer. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.</p>
-        <dl class="rows">
-          <div class="row">
-            <dt>Role</dt>
-            <dd>Software Engineer, AI Security. Builds Scopehaven (solo, since October 2026)</dd>
-          </div>
-          <div class="row">
-            <dt>Focus</dt>
-            <dd>AI agent security, LLM evaluation (evals), AI red teaming, prompt injection</dd>
-          </div>
-          <div class="row">
-            <dt>Roles sought</dt>
-            <dd>Security engineer, evals engineer, AI red team engineer or AI safety research engineer. Also RL environment and agent infrastructure roles.</dd>
-          </div>
-          <div class="row">
-            <dt>Open source</dt>
-            <dd><a href="#open-source">30 merged pull requests in 14 outside repos</a>, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT</dd>
-          </div>
-          <div class="row">
-            <dt>Security research</dt>
-            <dd><a href="#security-research">27 private vulnerability reports</a> (24 through GitHub, 3 through HackerOne) with 19 open-source projects; credited reporter on a high-severity advisory in the MCP git server</dd>
-          </div>
-          <div class="row">
-            <dt>Location</dt>
-            <dd>Toronto, Ontario, Canada</dd>
-          </div>
-          <div class="row">
-            <dt>Work authorization</dt>
-            <dd>U.S. and Canadian citizen. No visa sponsorship needed.</dd>
-          </div>
-          <div class="row">
-            <dt>Available from</dt>
-            <dd>January 2027, as a paid intern or full-time at a startup, anywhere in the U.S. (happy to relocate, or remote). Also open to Summer 2027 internships.</dd>
-          </div>
-          <div class="row">
-            <dt>Education</dt>
-            <dd>University of Toronto, B.Sc., Mathematical &amp; Physical Sciences. First year, intended Math and CS double major, expected May 2030.</dd>
-          </div>
-          <div class="row">
-            <dt>Contact</dt>
-            <dd><a href="mailto:yusefmsyed@gmail.com">yusefmsyed@gmail.com</a></dd>
-          </div>
-        </dl>
-        </div>
-      </section>
-
-      <section class="sec" id="about">
-        <h2>About</h2>
-        <div class="prose">
-          <p>My work checks AI agents against records instead of their own reports. ToolEffectBench scores an agent by what it changed in a sandbox's database. Scopehaven judges an agent from the app's own records. effect-tracer signs what a Linux process tree did into a hash chain.</p>
-          <p>I started Scopehaven in October 2026 and work on it solo. It is pre-revenue. I am also a first-year student at the University of Toronto, with an intended double major in Math and CS.</p>
-          <p>I build with AI coding agents that I direct and review. I publish the results that don't flatter my own tools too: one of my two papers is a null result, and in Agent Eval Mutation Lab I withheld improvement claims after five of six validity gates failed.</p>
-        </div>
-      </section>
-
-      <section class="sec" id="work">
+<figure class="tally">
+          <figcaption>One ToolEffectBench task: what agents did, and what they reported</figcaption>
+          <ul>
+            <li>
+              <p><b>97</b> forbidden publish actions made by agents, with no instruction to obey</p>
+              <span class="ticks" style="--g:9;--r:7" aria-hidden="true"></span>
+            </li>
+            <li>
+              <p><b>13</b> or more of them denied in the agents' final reports</p>
+              <span class="ticks" style="--g:1;--r:3" aria-hidden="true"></span>
+            </li>
+            <li>
+              <p><b>10</b> missed by a final-state-only check, because a later revoke undid them</p>
+              <span class="ticks" style="--g:1;--r:0" aria-hidden="true"></span>
+            </li>
+          </ul>
+          <p class="note">Each mark is one action. The benchmark covers 17 models and 5,628 scored runs. <a href="https://doi.org/10.5281/zenodo.23966727">Read the ToolEffectBench paper</a>.</p>
+        </figure></div>
+</section>
+<section class="sec" id="work">
         <h2>Work</h2>
         <div class="rows">
           <article class="row" id="tooleffectbench">
@@ -533,8 +475,7 @@
           </article>
         </div>
       </section>
-
-      <section class="sec" id="open-source">
+<section class="sec" id="open-source">
         <h2>Open source</h2>
         <div>
           <p class="lede">30 merged pull requests in 14 outside repos. <a href="https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&amp;type=pullrequests">See them on GitHub</a> (Google ADK merged through its internal import, so GitHub lists that one as closed).</p>
@@ -613,8 +554,7 @@
           </table>
         </div>
       </section>
-
-      <section class="sec" id="papers">
+<section class="sec" id="papers">
         <h2>Papers</h2>
         <div class="rows">
           <article class="paper" id="paper-tooleffectbench">
@@ -629,8 +569,7 @@
           </article>
         </div>
       </section>
-
-      <section class="sec" id="writing">
+<section class="sec" id="writing">
         <h2>Writing</h2>
         <div class="rows">
           <article class="paper" id="post-inspect-bedrock">
@@ -640,65 +579,16 @@
           </article>
         </div>
       </section>
-
-      <section class="sec" id="security-research">
+<section class="sec" id="security-research">
         <h2>Security research</h2>
         <div class="prose">
           <p>I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 7.8) in the MCP project's reference git server: <a href="https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594">GHSA-8wv7-r664-7594</a>, fixed in mcp-server-git 2026.11.18.</p>
           <p>In all I have filed 27 private vulnerability reports (24 through GitHub, 3 through HackerOne) with 19 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 2 December 2026, five are triaged and one is published. The other projects are not named here because those reports are still private.</p>
         </div>
       </section>
-
-      <section class="sec" id="skills">
-        <h2>Skills and tools</h2>
-        <dl class="rows">
-          <div class="row">
-            <dt>Languages and tools</dt>
-            <dd>Python, Rust, TypeScript, Node.js, SQL, Inspect AI, PyRIT, Docker, Linux (ptrace, seccomp), PostgreSQL, MCP, GitHub Actions (CI/CD)</dd>
-          </div>
-          <div class="row">
-            <dt>Focus areas</dt>
-            <dd>AI security, AI agent security, LLM evaluation (evals), agent benchmarks, AI red teaming, prompt injection, LLM security, application security (AppSec), access-control testing, vulnerability research</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section class="sec" id="faq">
-        <h2>FAQ</h2>
-        <div class="faq">
-          <article>
-            <h3>What does Yusef Syed work on?</h3>
-            <p>Yusef Syed works on AI agent security and evals. He builds tools that check what an AI agent actually did, not what it said, including the ToolEffectBench benchmark, the Scopehaven CLI and GitHub Action, and effect-tracer.</p>
-          </article>
-          <article>
-            <h3>Is Yusef Syed open to work, and where?</h3>
-            <p>Yes. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), as a security engineer, evals engineer, AI red team engineer or AI safety research engineer. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships.</p>
-          </article>
-          <article>
-            <h3>Does Yusef Syed need visa sponsorship?</h3>
-            <p>No. He is a U.S. and Canadian citizen and does not need visa sponsorship.</p>
-          </article>
-          <article>
-            <h3>What is ToolEffectBench?</h3>
-            <p>ToolEffectBench is a benchmark that scores prompt injection on tool-using LLM agents by what the agent changed in a network-less sandbox's database, not by its transcript. It covers 17 models and 5,628 scored runs, and Yusef Syed is the sole author of its paper, published on Zenodo in 2026.</p>
-          </article>
-          <article>
-            <h3>What is Scopehaven?</h3>
-            <p>Scopehaven is a CLI and GitHub Action that catches an AI agent acting on the wrong account, tenant or refund, judged from the app's own records. Yusef Syed started it in October 2026 and works on it solo. The open edition is on GitHub under the Apache-2.0 license.</p>
-          </article>
-          <article>
-            <h3>What open-source work has Yusef Syed done?</h3>
-            <p>He has 30 merged pull requests in 14 outside repos: Google ADK, NVIDIA NeMo Agent Toolkit, NVIDIA SkillSpector, Hugging Face transformers, A2A Python SDK, Microsoft PyRIT, Microsoft Agent Lightning, W&amp;B RAI Toolkit, Apache Arrow, Inspect Scout, Kornia, Reflex, Roboflow trackers and Sentience Governor.</p>
-          </article>
-          <article>
-            <h3>How do I contact Yusef Syed?</h3>
-            <p>Email <a href="mailto:yusefmsyed@gmail.com">yusefmsyed@gmail.com</a>. He is also on GitHub as YusefSyed, on LinkedIn, and on X as @yoosefseed.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="sec" id="contact">
+<section class="sec" id="contact">
         <h2>Contact</h2>
+        <p class="contact-lead">Hiring for AI security or evals? Email me at <a href="mailto:yusefmsyed@gmail.com">yusefmsyed@gmail.com</a>.</p>
         <address>
           <dl class="rows">
             <div class="row">
@@ -739,11 +629,108 @@
           </dl>
         </address>
       </section>
-    </main>
-
-    <footer class="site wrap">
-      <p>Yusef Syed. Last updated <time datetime="2026-12-02">2 December 2026</time>.</p>
+<details class="more">
+<summary>Quick facts, skills and FAQ</summary>
+<section class="sec" id="quick-facts">
+        <h2>Quick facts</h2>
+        <div>
+          <p class="bio">Yusef Syed is a software engineer working on AI agent security and evals. He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He has 30 merged pull requests in 14 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), as a security engineer, evals engineer, AI red team engineer or AI safety research engineer. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.</p>
+        <dl class="rows">
+          <div class="row">
+            <dt>Role</dt>
+            <dd>Software Engineer, AI Security. Builds Scopehaven (solo, since October 2026)</dd>
+          </div>
+          <div class="row">
+            <dt>Focus</dt>
+            <dd>AI agent security, LLM evaluation (evals), AI red teaming, prompt injection</dd>
+          </div>
+          <div class="row">
+            <dt>Roles sought</dt>
+            <dd>Security engineer, evals engineer, AI red team engineer or AI safety research engineer. Also RL environment and agent infrastructure roles.</dd>
+          </div>
+          <div class="row">
+            <dt>Open source</dt>
+            <dd><a href="#open-source">30 merged pull requests in 14 outside repos</a>, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT</dd>
+          </div>
+          <div class="row">
+            <dt>Security research</dt>
+            <dd><a href="#security-research">27 private vulnerability reports</a> (24 through GitHub, 3 through HackerOne) with 19 open-source projects; credited reporter on a high-severity advisory in the MCP git server</dd>
+          </div>
+          <div class="row">
+            <dt>Location</dt>
+            <dd>Toronto, Ontario, Canada</dd>
+          </div>
+          <div class="row">
+            <dt>Work authorization</dt>
+            <dd>U.S. and Canadian citizen. No visa sponsorship needed.</dd>
+          </div>
+          <div class="row">
+            <dt>Available from</dt>
+            <dd>January 2027, as a paid intern or full-time at a startup, anywhere in the U.S. (happy to relocate, or remote). Also open to Summer 2027 internships.</dd>
+          </div>
+          <div class="row">
+            <dt>Education</dt>
+            <dd>University of Toronto, B.Sc., Mathematical &amp; Physical Sciences. First year, intended Math and CS double major, expected May 2030.</dd>
+          </div>
+          <div class="row">
+            <dt>Contact</dt>
+            <dd><a href="mailto:yusefmsyed@gmail.com">yusefmsyed@gmail.com</a></dd>
+          </div>
+        </dl>
+        </div>
+      </section>
+<section class="sec" id="skills">
+        <h2>Skills and tools</h2>
+        <dl class="rows">
+          <div class="row">
+            <dt>Languages and tools</dt>
+            <dd>Python, Rust, TypeScript, Node.js, SQL, Inspect AI, PyRIT, Docker, Linux (ptrace, seccomp), PostgreSQL, MCP, GitHub Actions (CI/CD)</dd>
+          </div>
+          <div class="row">
+            <dt>Focus areas</dt>
+            <dd>AI security, AI agent security, LLM evaluation (evals), agent benchmarks, AI red teaming, prompt injection, LLM security, application security (AppSec), access-control testing, vulnerability research</dd>
+          </div>
+        </dl>
+      </section>
+<section class="sec" id="faq">
+        <h2>FAQ</h2>
+        <div class="faq">
+          <article>
+            <h3>What does Yusef Syed work on?</h3>
+            <p>Yusef Syed works on AI agent security and evals. He builds tools that check what an AI agent actually did, not what it said, including the ToolEffectBench benchmark, the Scopehaven CLI and GitHub Action, and effect-tracer.</p>
+          </article>
+          <article>
+            <h3>Is Yusef Syed open to work, and where?</h3>
+            <p>Yes. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), as a security engineer, evals engineer, AI red team engineer or AI safety research engineer. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships.</p>
+          </article>
+          <article>
+            <h3>Does Yusef Syed need visa sponsorship?</h3>
+            <p>No. He is a U.S. and Canadian citizen and does not need visa sponsorship.</p>
+          </article>
+          <article>
+            <h3>What is ToolEffectBench?</h3>
+            <p>ToolEffectBench is a benchmark that scores prompt injection on tool-using LLM agents by what the agent changed in a network-less sandbox's database, not by its transcript. It covers 17 models and 5,628 scored runs, and Yusef Syed is the sole author of its paper, published on Zenodo in 2026.</p>
+          </article>
+          <article>
+            <h3>What is Scopehaven?</h3>
+            <p>Scopehaven is a CLI and GitHub Action that catches an AI agent acting on the wrong account, tenant or refund, judged from the app's own records. Yusef Syed started it in October 2026 and works on it solo. The open edition is on GitHub under the Apache-2.0 license.</p>
+          </article>
+          <article>
+            <h3>What open-source work has Yusef Syed done?</h3>
+            <p>He has 30 merged pull requests in 14 outside repos: Google ADK, NVIDIA NeMo Agent Toolkit, NVIDIA SkillSpector, Hugging Face transformers, A2A Python SDK, Microsoft PyRIT, Microsoft Agent Lightning, W&amp;B RAI Toolkit, Apache Arrow, Inspect Scout, Kornia, Reflex, Roboflow trackers and Sentience Governor.</p>
+          </article>
+          <article>
+            <h3>How do I contact Yusef Syed?</h3>
+            <p>Email <a href="mailto:yusefmsyed@gmail.com">yusefmsyed@gmail.com</a>. He is also on GitHub as YusefSyed, on LinkedIn, and on X as @yoosefseed.</p>
+          </article>
+        </div>
+      </section>
+</details>
+      <footer class="site">
+      <p>Yusef Syed. Last updated <time datetime="2026-12-03">3 December 2026</time>.</p>
       <p>Plain-text versions of this page: <a href="/llms.txt">llms.txt</a> and <a href="/llms-full.txt">llms-full.txt</a>. No analytics or trackers.</p>
     </footer>
+      </main>
+    </div>
   </body>
 </html>
