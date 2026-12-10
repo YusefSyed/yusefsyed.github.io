@@ -1,14 +1,14 @@
 # Yusef Syed
 
-> Yusef Syed is a software engineer working on AI agent security and evals. He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He builds tools that check what an AI agent actually did, not what it said. He has 30 merged pull requests in 14 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), and is also open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
+> Yusef Syed is a software engineer working on AI agent security and evals. He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He builds tools that check what an AI agent actually did, not what it said. He has 32 merged pull requests in 16 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), and is also open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
 
 Quick facts:
 
 - Role: Software Engineer, AI Security. Builds Scopehaven (solo, started October 2026)
 - Focus: AI agent security, LLM evaluation (evals), AI red teaming, prompt injection
 - Roles sought: security engineer, evals engineer, AI red team engineer or AI safety research engineer; also RL environment and agent infrastructure roles
-- Open source: 30 merged pull requests in 14 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT
-- Security research: credited reporter on a high-severity advisory (CVSS 7.8) in the MCP project's reference git server (https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594); 27 private vulnerability reports (24 through GitHub, 3 through HackerOne) with 19 open-source projects, five triaged and one published as of 2 December 2026
+- Open source: 32 merged pull requests in 16 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT
+- Security research: three published advisories, each with shared reporter credit: CVE-2026-148141, high (CVSS 7.5), in Pydantic AI (https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw); high (CVSS 7.8) in the MCP project's reference git server (https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594); medium (CVSS 5.3) in FastMCP (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2). 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects, 7 accepted by maintainers and three published as of 10 December 2026
 - Location: Toronto, Ontario, Canada
 - Work authorization: U.S. and Canadian citizen; no visa sponsorship needed
 - Available from: January 2027 (paid intern or full-time at a startup, anywhere in the U.S., happy to relocate or remote); also open to Summer 2027 internships
@@ -38,7 +38,7 @@ Quick facts:
 
 ## Open source
 
-30 merged pull requests in 14 outside repos.
+32 merged pull requests in 16 outside repos.
 
 - [google/adk-python #8074](https://github.com/google/adk-python/pull/8074): Google ADK. Fixed an eval that scored a matching no-argument tool call as a miss. Merged through Google's internal import as commit 6e448cf.
 - [NVIDIA/NeMo-Agent-Toolkit #2641](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641): NVIDIA NeMo Agent Toolkit. Two merged pull requests, including one that reports unparseable RAG-judge replies as errors.
@@ -54,6 +54,8 @@ Quick facts:
 - [reflex-dev/reflex #7829](https://github.com/reflex-dev/reflex/pull/7829): Reflex. A leftover nocompile marker no longer skips the next CLI compile.
 - [roboflow/trackers #675](https://github.com/roboflow/trackers/pull/675): Roboflow trackers. Skips hidden files when discovering detection sequences.
 - [crescerelabs/sentience-governor #28](https://github.com/crescerelabs/sentience-governor/pull/28): Sentience Governor. Three merged pull requests.
+- [getsentry/sentry-python #7397](https://github.com/getsentry/sentry-python/pull/7397): Sentry Python SDK. Matches Sentry URLs by parsed hostname.
+- [promptfoo/promptfoo #12549](https://github.com/promptfoo/promptfoo/pull/12549): promptfoo. Isolates cloud config files in red-team generate.
 
 ## Contact
 

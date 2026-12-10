@@ -2,11 +2,11 @@
 
 Software engineer, AI agent security and evals. Toronto, Ontario.
 
-Source: https://yusefsyed.github.io/ (last updated 2026-12-02). This file is the full text of that page in Markdown.
+Source: https://yusefsyed.github.io/ (last updated 2026-12-10). This file is the full text of that page in Markdown.
 
 > I build tools that check what an AI agent actually did, not what it said.
 
-Yusef Syed is a software engineer working on AI agent security and evals. He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He has 30 merged pull requests in 14 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), as a security engineer, evals engineer, AI red team engineer or AI safety research engineer. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
+Yusef Syed is a software engineer working on AI agent security and evals. He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He has 32 merged pull requests in 16 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or full-time, anywhere in the U.S. (happy to relocate, or remote), as a security engineer, evals engineer, AI red team engineer or AI safety research engineer. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
 
 One ToolEffectBench task, what agents did and what they reported:
 
@@ -21,8 +21,8 @@ The benchmark covers 17 models and 5,628 scored runs. Paper: https://doi.org/10.
 - Role: Software Engineer, AI Security. Builds Scopehaven (solo, since October 2026)
 - Focus: AI agent security, LLM evaluation (evals), AI red teaming, prompt injection
 - Roles sought: Security engineer, evals engineer, AI red team engineer or AI safety research engineer. Also RL environment and agent infrastructure roles.
-- Open source: 30 merged pull requests in 14 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT
-- Security research: 27 private vulnerability reports (24 through GitHub, 3 through HackerOne) with 19 open-source projects; credited reporter on a high-severity advisory in the MCP git server
+- Open source: 32 merged pull requests in 16 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT
+- Security research: 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects; three published advisories with shared credit, including CVE-2026-148141 (high) in Pydantic AI and a high-severity advisory in the MCP git server
 - Location: Toronto, Ontario, Canada
 - Work authorization: U.S. and Canadian citizen. No visa sponsorship needed.
 - Available from: January 2027, as a paid intern or full-time at a startup, anywhere in the U.S. (happy to relocate, or remote). Also open to Summer 2027 internships.
@@ -89,7 +89,7 @@ Swift, team of four.
 
 ## Open source
 
-30 merged pull requests in 14 outside repos. All on GitHub: https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests (Google ADK merged through its internal import, so GitHub lists that one as closed).
+32 merged pull requests in 16 outside repos. All on GitHub: https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests (Google ADK merged through its internal import, so GitHub lists that one as closed).
 
 | Repository | Merged | Change | Pull request |
 |---|---|---|---|
@@ -107,7 +107,9 @@ Swift, team of four.
 | Reflex | 1 | A leftover nocompile marker no longer skips the next CLI compile. | https://github.com/reflex-dev/reflex/pull/7829 |
 | Roboflow trackers | 1 | Skips hidden files when discovering detection sequences. | https://github.com/roboflow/trackers/pull/675 |
 | Sentience Governor | 3 | Three merged pull requests. | for example https://github.com/crescerelabs/sentience-governor/pull/28 |
-| Total, 14 repositories | 30 | | |
+| Sentry Python SDK | 1 | Matches Sentry URLs by parsed hostname. | https://github.com/getsentry/sentry-python/pull/7397 |
+| promptfoo | 1 | Isolates cloud config files in red-team generate. | https://github.com/promptfoo/promptfoo/pull/12549 |
+| Total, 16 repositories | 32 | | |
 
 ## Papers
 
@@ -132,9 +134,15 @@ A blind, timestamped comparison on 96 planted-defect and 96 clean cases. My own 
 
 ## Security research
 
+Three of my reports are now published advisories, each with shared credit.
+
+My first CVE is CVE-2026-148141 (https://www.cve.org/CVERecord?id=CVE-2026-148141), a high-severity advisory (CVSS 7.5) in Pydantic AI: GHSA-7rc6-jpf2-2wcw (https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw), published 9 December 2026. Its PlaywrightBrowser and CDPBrowser let a page reach private addresses that the egress policy refuses (SSRF). I am a credited reporter, alongside other credited finders.
+
 I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 7.8) in the MCP project's reference git server: GHSA-8wv7-r664-7594 (https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594), fixed in mcp-server-git 2026.11.18. Write-up: https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/
 
-In all I have filed 27 private vulnerability reports (24 through GitHub, 3 through HackerOne) with 19 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 2 December 2026, five are triaged and one is published. The other projects are not named here because those reports are still private.
+I am also a credited reporter, with a co-reporter, on a medium-severity advisory (CVSS 5.3) in FastMCP: GHSA-53cj-f5h2-r9x2 (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2), where a percent-encoded or fragment-suffixed URI could read a resource the server denies. Fixed in fastmcp 3.4.13 and 4.2.7.
+
+In all I have filed 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 10 December 2026, maintainers have accepted 7 and three are published. The other projects are not named here because those reports are still private.
 
 ## Skills and tools
 
@@ -165,7 +173,7 @@ Scopehaven is a CLI and GitHub Action that catches an AI agent acting on the wro
 
 ### What open-source work has Yusef Syed done?
 
-He has 30 merged pull requests in 14 outside repos: Google ADK, NVIDIA NeMo Agent Toolkit, NVIDIA SkillSpector, Hugging Face transformers, A2A Python SDK, Microsoft PyRIT, Microsoft Agent Lightning, W&B RAI Toolkit, Apache Arrow, Inspect Scout, Kornia, Reflex, Roboflow trackers and Sentience Governor.
+He has 32 merged pull requests in 16 outside repos: Google ADK, NVIDIA NeMo Agent Toolkit, NVIDIA SkillSpector, Hugging Face transformers, A2A Python SDK, Microsoft PyRIT, Microsoft Agent Lightning, W&B RAI Toolkit, Apache Arrow, Inspect Scout, Kornia, Reflex, Roboflow trackers, Sentience Governor, Sentry Python SDK and promptfoo.
 
 ### How do I contact Yusef Syed?
 
