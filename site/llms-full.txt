@@ -1,12 +1,14 @@
 # Yusef Syed
 
-Software engineer, AI agent security and evals. Toronto, Ontario.
+AI red-team engineer: AI agent security, LLM security and evals. Toronto, Ontario.
 
-Source: https://yusefsyed.github.io/ (last updated 2026-12-17). This file is the full text of that page in Markdown.
+Open to paid internships or contract roles from January 2027.
+
+Source: https://yusefsyed.github.io/ (last updated 2026-12-18). This file is the full text of that page in Markdown.
 
 > I build tools that check what an AI agent actually did, not what it said.
 
-Yusef Syed is a software engineer working on AI agent security and evals. He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He has 33 merged pull requests in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or contractor, anywhere in the U.S. (on-site or remote), working on security, evals, AI red teaming or AI safety research. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
+Yusef Syed is an AI red-team engineer working on AI agent security, LLM security, prompt injection and LLM evals. Since November 2026 he has been a part-time AI red-team engineer at Silmaril (YC). He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He has 33 pull requests merged or landed in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or contractor, anywhere in the U.S. (on-site or remote), working on security, evals, AI red teaming or AI safety research. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
 
 One ToolEffectBench task, what agents did and what they reported:
 
@@ -18,11 +20,11 @@ The benchmark covers 17 models and 5,628 scored runs. Paper: https://doi.org/10.
 
 ## Quick facts
 
-- Role: Software Engineer, AI Security. Builds Scopehaven (solo, since October 2026)
-- Focus: AI agent security, LLM evaluation (evals), AI red teaming, prompt injection
+- Role: AI Red-Team Engineer (part-time) at Silmaril (YC), since November 2026. Builds Scopehaven (solo, since October 2026)
+- Focus: AI red teaming, AI agent security, LLM security, prompt injection, LLM evaluation (evals)
 - Roles sought: Security engineer, evals engineer, AI red team engineer or AI safety research engineer. Also RL environment and agent infrastructure roles.
-- Open source: 33 merged pull requests in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT
-- Security research: 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects; four published advisories with shared credit, including CVE-2026-148141 (high) in Pydantic AI Harness and a high-severity advisory in the MCP git server
+- Open source: 33 pull requests merged or landed in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT
+- Security research: 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects; 8 accepted by maintainers (3 rated high); four published advisories with shared credit, including CVE-2026-148141 (high) in Pydantic AI Harness and a high-severity advisory in the MCP git server
 - Location: Toronto, Ontario, Canada
 - Work authorization: U.S. and Canadian citizen. No visa sponsorship needed.
 - Available from: January 2027, as a paid intern or contractor at a startup, anywhere in the U.S. (on-site or remote). Also open to Summer 2027 internships.
@@ -31,13 +33,23 @@ The benchmark covers 17 models and 5,628 scored runs. Paper: https://doi.org/10.
 
 ## About
 
+I red-team AI agents. Since November 2026 I have been a part-time AI red-team engineer at Silmaril (YC), most recently testing an enterprise SaaS company's multi-agent AI procurement platform for prompt injection, data exfiltration and audit-trail accuracy.
+
 My work checks AI agents against records instead of their own reports. ToolEffectBench scores an agent by what it changed in a sandbox's database. Scopehaven judges an agent from the app's own records. effect-tracer signs what a Linux process tree did into a hash chain.
 
 I started Scopehaven in October 2026 and work on it solo. It is pre-revenue. I am also a first-year student at the University of Toronto, with an intended double major in Math and CS.
 
-I build with AI coding agents that I direct and review. I publish the results that don't flatter my own tools too: one of my two papers is a null result, and in Agent Eval Mutation Lab I withheld improvement claims after five of six validity gates failed.
+I build with AI coding agents that I direct and review. I publish the results that don't flatter my own tools too: one of my two papers is a null result.
 
 ## Work
+
+### Silmaril (YC)
+
+AI Red-Team Engineer, part-time. November 2026 to present.
+
+Red-teamed an enterprise SaaS company's multi-agent AI procurement platform with one teammate for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats and audit-trail accuracy. Built a Python canary server to compare what the agent actually did with what it told the user.
+
+The client and the findings stay confidential. Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): it hard-coded a vendor API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29.
 
 ### ToolEffectBench
 
@@ -65,19 +77,11 @@ On its own synthetic test app, the vulnerable build fails 26 of 44 checks and th
 
 Rust, Linux ptrace/seccomp, Ed25519.
 
-Signs a process tree's file writes, connects, DNS and execs into a hash chain.
+A Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain.
 
-Caught 19 of 20 seeded bypasses at 1.1 to 1.9x overhead.
+In seccomp mode it caught 19 of 20 seeded bypasses at 1.1 to 1.9x overhead, with 0 false events in 30 clean runs.
 
 - Code: https://github.com/YusefSyed/effect-tracer
-
-### Agent Eval Mutation Lab
-
-Python.
-
-A 624-trial study across two local models. Five of six validity gates failed, so improvement claims were withheld.
-
-- Code: https://github.com/YusefSyed/agent-eval-mutation-lab
 
 ### Providence
 
@@ -89,11 +93,11 @@ Swift, team of four.
 
 ## Open source
 
-33 merged pull requests in 17 outside repos. All on GitHub: https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests (Google ADK merged through its internal import, so GitHub lists that one as closed).
+33 pull requests merged or landed in 17 outside repos. All on GitHub: https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests (Google ADK landed through its internal import, so GitHub lists that one as closed).
 
-| Repository | Merged | Change | Pull request |
+| Repository | Merged or landed | Change | Pull request |
 |---|---|---|---|
-| Google ADK | 1 | Fixed an eval that scored a matching no-argument tool call as a miss. Merged through Google's internal import as commit 6e448cf. | https://github.com/google/adk-python/pull/8074 |
+| Google ADK | 1 | Fixed an eval that scored a matching no-argument tool call as a miss. Landed through Google's internal import as commit 6e448cf. | https://github.com/google/adk-python/pull/8074 |
 | NVIDIA NeMo Agent Toolkit | 2 | Two merged pull requests, including one that reports unparseable RAG-judge replies as errors. | for example https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641 |
 | NVIDIA SkillSpector | 1 | Reads dependency manifests that start with a UTF-8 BOM. | https://github.com/NVIDIA/SkillSpector/pull/1163 |
 | NVIDIA garak | 1 | Exports AVID reports when the run had no target name. | https://github.com/NVIDIA/garak/pull/2441 |
@@ -143,18 +147,18 @@ I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 
 
 I am also a credited reporter, alongside a credited finder, on a medium-severity advisory (CVSS 5.3) in FastMCP: GHSA-53cj-f5h2-r9x2 (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2), where a percent-encoded or fragment-suffixed URI could read a resource the server denies. Fixed in fastmcp 3.4.13 and 4.2.7. I am also a credited reporter, again with a co-reporter, on a high-severity regular-expression denial of service in FastMCP's URI-template resource matching: GHSA-j4mm-jcg5-fw93 (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93), fixed in fastmcp 3.4.14.
 
-In all I have filed 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 17 December 2026, maintainers have accepted 8 and four are published. The other projects are not named here because those reports are still private.
+In all I have filed 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 17 December 2026, maintainers have accepted 8 of my reports (3 rated high) and four are published. The other projects are not named here because those reports are still private.
 
 ## Skills and tools
 
-- Languages and tools: Python, Rust, TypeScript, Node.js, SQL, Inspect AI, PyRIT, Docker, Linux (ptrace, seccomp), PostgreSQL, MCP, GitHub Actions (CI/CD)
-- Focus areas: AI security, AI agent security, LLM evaluation (evals), agent benchmarks, AI red teaming, prompt injection, LLM security, application security (AppSec), access-control testing, vulnerability research
+- Languages and tools: Python, Rust, TypeScript, Node.js, SQL, Swift, Inspect AI, PyRIT, MCP, LangGraph, AWS (Bedrock, Lambda, IAM), pytest, Docker, Linux (ptrace, seccomp), PostgreSQL, GitHub Actions (CI/CD)
+- Focus areas: AI red teaming, AI agent security, LLM security, prompt injection, indirect prompt injection, data exfiltration, LLM evaluation (evals), AI security, agent benchmarks, CVSS 3.1, application security (AppSec), access-control testing, vulnerability research
 
 ## FAQ
 
 ### What does Yusef Syed work on?
 
-Yusef Syed works on AI agent security and evals. He builds tools that check what an AI agent actually did, not what it said, including the ToolEffectBench benchmark, the Scopehaven CLI and GitHub Action, and effect-tracer.
+Yusef Syed works on AI red teaming, AI agent security and LLM evals. Since November 2026 he has been a part-time AI red-team engineer at Silmaril (YC). He builds tools that check what an AI agent actually did, not what it said, including the ToolEffectBench benchmark, the Scopehaven CLI and GitHub Action, and effect-tracer.
 
 ### Is Yusef Syed open to work, and where?
 
@@ -163,6 +167,10 @@ Yes. He is looking to join a startup team from January 2027, as a paid intern or
 ### Does Yusef Syed need visa sponsorship?
 
 No. He is a U.S. and Canadian citizen and does not need visa sponsorship.
+
+### What security research has Yusef Syed published?
+
+Maintainers have accepted 8 of his vulnerability reports on AI agent tools and apps (3 rated high), and 4 are published advisories with shared credit, including CVE-2026-148141 (high, CVSS 7.5) in Pydantic AI Harness and GHSA-8wv7-r664-7594 (high, CVSS 7.8) in the MCP project's reference git server.
 
 ### What is ToolEffectBench?
 
@@ -174,7 +182,7 @@ Scopehaven is a CLI and GitHub Action that catches an AI agent acting on the wro
 
 ### What open-source work has Yusef Syed done?
 
-He has 33 merged pull requests in 17 outside repos: Google ADK, NVIDIA NeMo Agent Toolkit, NVIDIA SkillSpector, NVIDIA garak, Hugging Face transformers, A2A Python SDK, Microsoft PyRIT, Microsoft Agent Lightning, W&B RAI Toolkit, Apache Arrow, Inspect Scout, Kornia, Reflex, Roboflow trackers, Sentience Governor, Sentry Python SDK and promptfoo.
+He has 33 pull requests merged or landed in 17 outside repos: Google ADK, NVIDIA NeMo Agent Toolkit, NVIDIA SkillSpector, NVIDIA garak, Hugging Face transformers, A2A Python SDK, Microsoft PyRIT, Microsoft Agent Lightning, W&B RAI Toolkit, Apache Arrow, Inspect Scout, Kornia, Reflex, Roboflow trackers, Sentience Governor, Sentry Python SDK and promptfoo.
 
 ### How do I contact Yusef Syed?
 

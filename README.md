@@ -14,7 +14,7 @@ then sections with stable anchors:
 |---|---|
 | `#quick-facts` | Role, focus, location, work authorization, availability, education, contact |
 | `#about` | Short first-person description |
-| `#work` | ToolEffectBench, Scopehaven, effect-tracer, Agent Eval Mutation Lab, Providence |
+| `#work` | Silmaril (YC) red-team engagement, ToolEffectBench, Scopehaven, effect-tracer, Providence |
 | `#open-source` | Merged pull requests by repository, with a total |
 | `#papers` | The two Zenodo papers, linked by DOI |
 | `#security-research` | Advisory and report counts (projects are not named) |
