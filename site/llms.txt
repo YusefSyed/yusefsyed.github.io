@@ -1,6 +1,6 @@
 # Yusef Syed
 
-> Yusef Syed is an AI red-team engineer working on AI agent security, LLM security, prompt injection and LLM evals. Since November 2026 he has been a part-time AI red-team engineer at Silmaril (YC). He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He builds tools that check what an AI agent actually did, not what it said. He has 33 pull requests merged or landed in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is open to paid internships or contract roles from January 2027, anywhere in the U.S. (on-site or remote), and is also open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
+> Yusef Syed is an AI red-team engineer working on AI agent security, LLM security, prompt injection and LLM evals. Since November 2026 he has been a part-time AI red-team engineer at Silmaril (YC). He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He builds tools that check what an AI agent actually did, not what it said. He has 33 pull requests merged or landed in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is open to paid internships or contract roles from January 2027, anywhere in the U.S., especially San Francisco and New York (on-site or remote), and is also open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
 
 Quick facts:
 
@@ -24,7 +24,7 @@ Quick facts:
 
 ## Work and projects
 
-- Silmaril (YC): AI Red-Team Engineer, part-time, November 2026 to present. Red-teamed an enterprise SaaS company's multi-agent AI procurement platform with one teammate for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats) for prompt injection, data exfiltration and audit-trail accuracy; client and findings confidential.
+- Silmaril (YC): AI Red-Team Engineer, part-time, November 2026 to present. Red-teamed an enterprise SaaS company's multi-agent AI workflow platform with one teammate for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats) for prompt injection, data exfiltration and audit-trail accuracy; client and findings confidential.
 - [ToolEffectBench](https://github.com/YusefSyed/tool-effect-bench): benchmark that scores prompt injection on tool-using LLM agents by what the agent changed in a network-less sandbox's database, not by its transcript. 17 models, 5,628 scored runs. Python, Inspect AI, Docker.
 - [Scopehaven](https://scopehaven.dev): CLI and GitHub Action that catches an AI agent acting on the wrong account, tenant or refund, judged from the app's own records.
 - [Scopehaven open edition](https://github.com/YusefSyed/scopehaven-oss): Node.js, Apache-2.0, v0.7.0. On its own synthetic test app the vulnerable build fails 26 of 44 checks and the repaired build passes 44 of 44.

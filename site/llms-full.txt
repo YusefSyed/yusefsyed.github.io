@@ -8,7 +8,7 @@ Source: https://yusefsyed.github.io/ (last updated 2026-12-18). This file is the
 
 > I build tools that check what an AI agent actually did, not what it said.
 
-Yusef Syed is an AI red-team engineer working on AI agent security, LLM security, prompt injection and LLM evals. Since November 2026 he has been a part-time AI red-team engineer at Silmaril (YC). He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He has 33 pull requests merged or landed in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or contractor, anywhere in the U.S. (on-site or remote), working on security, evals, AI red teaming or AI safety research. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
+Yusef Syed is an AI red-team engineer working on AI agent security, LLM security, prompt injection and LLM evals. Since November 2026 he has been a part-time AI red-team engineer at Silmaril (YC). He built Scopehaven and is a first-year student at the University of Toronto, based in Toronto, Ontario. He has 33 pull requests merged or landed in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT. He is looking to join a startup team from January 2027, as a paid intern or contractor, anywhere in the U.S., especially San Francisco and New York (on-site or remote), working on security, evals, AI red teaming or AI safety research. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships. He is a U.S. and Canadian citizen and needs no visa sponsorship.
 
 One ToolEffectBench task, what agents did and what they reported:
 
@@ -27,13 +27,13 @@ The benchmark covers 17 models and 5,628 scored runs. Paper: https://doi.org/10.
 - Security research: 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects; 8 accepted by maintainers (3 rated high); four published advisories with shared credit, including CVE-2026-148141 (high) in Pydantic AI Harness and a high-severity advisory in the MCP git server
 - Location: Toronto, Ontario, Canada
 - Work authorization: U.S. and Canadian citizen. No visa sponsorship needed.
-- Available from: January 2027, as a paid intern or contractor at a startup, anywhere in the U.S. (on-site or remote). Also open to Summer 2027 internships.
+- Available from: January 2027, as a paid intern or contractor at a startup, anywhere in the U.S., especially San Francisco and New York (on-site or remote). Also open to Summer 2027 internships.
 - Education: University of Toronto, B.Sc., Mathematical & Physical Sciences. First year, intended Math and CS double major, expected May 2030.
 - Contact: yusefmsyed@gmail.com
 
 ## About
 
-I red-team AI agents. Since November 2026 I have been a part-time AI red-team engineer at Silmaril (YC), most recently testing an enterprise SaaS company's multi-agent AI procurement platform for prompt injection, data exfiltration and audit-trail accuracy.
+I red-team AI agents. Since November 2026 I have been a part-time AI red-team engineer at Silmaril (YC), most recently testing an enterprise SaaS company's multi-agent AI workflow platform for prompt injection, data exfiltration and audit-trail accuracy.
 
 My work checks AI agents against records instead of their own reports. ToolEffectBench scores an agent by what it changed in a sandbox's database. Scopehaven judges an agent from the app's own records. effect-tracer signs what a Linux process tree did into a hash chain.
 
@@ -47,9 +47,9 @@ I build with AI coding agents that I direct and review. I publish the results th
 
 AI Red-Team Engineer, part-time. November 2026 to present.
 
-Red-teamed an enterprise SaaS company's multi-agent AI procurement platform with one teammate for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats and audit-trail accuracy. Built a Python canary server to compare what the agent actually did with what it told the user.
+Red-teamed an enterprise SaaS company's multi-agent AI workflow platform with one teammate for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats and audit-trail accuracy. Built a Python canary server to compare what the agent actually did with what it told the user.
 
-The client and the findings stay confidential. Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): it hard-coded a vendor API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29.
+The client and the findings stay confidential. Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): it hard-coded an API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29.
 
 ### ToolEffectBench
 
@@ -162,7 +162,7 @@ Yusef Syed works on AI red teaming, AI agent security and LLM evals. Since Novem
 
 ### Is Yusef Syed open to work, and where?
 
-Yes. He is looking to join a startup team from January 2027, as a paid intern or contractor, anywhere in the U.S. (on-site or remote), working on security, evals, AI red teaming or AI safety research. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships.
+Yes. He is looking to join a startup team from January 2027, as a paid intern or contractor, anywhere in the U.S., especially San Francisco and New York (on-site or remote), working on security, evals, AI red teaming or AI safety research. He is also interested in RL environment and agent infrastructure roles, and open to Summer 2027 internships.
 
 ### Does Yusef Syed need visa sponsorship?
 
