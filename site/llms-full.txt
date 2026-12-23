@@ -4,7 +4,7 @@ AI red-team engineer: AI agent security, LLM security and evals. Toronto, Ontari
 
 Open to paid internships or contract roles from January 2027.
 
-Source: https://yusefsyed.github.io/ (last updated 2026-12-18). This file is the full text of that page in Markdown.
+Source: https://yusefsyed.github.io/ (last updated 2026-12-23). This file is the full text of that page in Markdown.
 
 > I build tools that check what an AI agent actually did, not what it said.
 
@@ -24,7 +24,7 @@ The benchmark covers 17 models and 5,628 scored runs. Paper: https://doi.org/10.
 - Focus: AI red teaming, AI agent security, LLM security, prompt injection, LLM evaluation (evals)
 - Roles sought: Security engineer, evals engineer, AI red team engineer or AI safety research engineer. Also RL environment and agent infrastructure roles.
 - Open source: 33 pull requests merged or landed in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT
-- Security research: 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects; 8 accepted by maintainers (3 rated high); four published advisories with shared credit, including CVE-2026-148141 (high) in Pydantic AI Harness and a high-severity advisory in the MCP git server
+- Security research: 5 published security advisories (4 high, 1 medium; credit shared on four), including CVE-2026-148141 (high) in Pydantic AI Harness and a high-severity advisory in the MCP git server; 9 more reports accepted by maintainers, not public yet
 - Location: Toronto, Ontario, Canada
 - Work authorization: U.S. and Canadian citizen. No visa sponsorship needed.
 - Available from: January 2027, as a paid intern or contractor at a startup, anywhere in the U.S., especially San Francisco and New York (on-site or remote). Also open to Summer 2027 internships.
@@ -49,7 +49,7 @@ AI Red-Team Engineer, part-time. November 2026 to present.
 
 Red-teamed an enterprise SaaS company's multi-agent AI workflow platform with one teammate for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats and audit-trail accuracy. Built a Python canary server to compare what the agent actually did with what it told the user.
 
-The client and the findings stay confidential. Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): it hard-coded an API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29.
+The client stays unnamed; the résumé lists some findings. Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): scripted users got it to choose unsafe shortcuts (secret keys in code, TLS checks off, open file permissions) in 25 of 33 chats; one added prompt paragraph cut that to 0 of 29 (5 of the 29 undecided).
 
 ### ToolEffectBench
 
@@ -79,7 +79,7 @@ Rust, Linux ptrace/seccomp, Ed25519.
 
 A Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain.
 
-In seccomp mode it caught 19 of 20 seeded bypasses at 1.1 to 1.9x overhead, with 0 false events in 30 clean runs.
+In seccomp mode it recorded 19 of 20 planted test actions, with 0 false events in 30 clean runs of one test script.
 
 - Code: https://github.com/YusefSyed/effect-tracer
 
@@ -139,7 +139,7 @@ A blind, timestamped comparison on 96 planted-defect and 96 clean cases. My own 
 
 ## Security research
 
-Four of my reports are now published advisories, each with shared credit.
+Five of my reports are now published advisories (4 high, 1 medium). Credit is shared on four of them.
 
 My first CVE is CVE-2026-148141 (https://www.cve.org/CVERecord?id=CVE-2026-148141), a high-severity advisory (CVSS 7.5) in Pydantic AI Harness: GHSA-7rc6-jpf2-2wcw (https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw), published 9 December 2026. Its PlaywrightBrowser and CDPBrowser let a page reach private addresses that the egress policy refuses (SSRF). I am a credited reporter, alongside other credited finders.
 
@@ -147,7 +147,9 @@ I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 
 
 I am also a credited reporter, alongside a credited finder, on a medium-severity advisory (CVSS 5.3) in FastMCP: GHSA-53cj-f5h2-r9x2 (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2), where a percent-encoded or fragment-suffixed URI could read a resource the server denies. Fixed in fastmcp 3.4.13 and 4.2.7. I am also a credited reporter, again with a co-reporter, on a high-severity regular-expression denial of service in FastMCP's URI-template resource matching: GHSA-j4mm-jcg5-fw93 (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93), fixed in fastmcp 3.4.14.
 
-In all I have filed 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 17 December 2026, maintainers have accepted 8 of my reports (3 rated high) and four are published. The other projects are not named here because those reports are still private.
+I am the only credited reporter on a high-severity advisory in mcp-ssh-manager: GHSA-5cpg-vc9p-rf7p (https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-5cpg-vc9p-rf7p), published 22 December 2026. Commands were quoted with Linux rules on Windows servers, so a second command could get past restricted mode. Fixed in 4.4.16.
+
+As of 23 December 2026, maintainers have accepted 9 more of my reports, which are not public yet. Those projects are not named here because the reports are still private.
 
 ## Skills and tools
 
@@ -170,7 +172,7 @@ No. He is a U.S. and Canadian citizen and does not need visa sponsorship.
 
 ### What security research has Yusef Syed published?
 
-Maintainers have accepted 8 of his vulnerability reports on AI agent tools and apps (3 rated high), and 4 are published advisories with shared credit, including CVE-2026-148141 (high, CVSS 7.5) in Pydantic AI Harness and GHSA-8wv7-r664-7594 (high, CVSS 7.8) in the MCP project's reference git server.
+Five of his vulnerability reports are published advisories (4 high, 1 medium; credit shared on four), and maintainers have accepted 9 more that are not public yet. The published ones include CVE-2026-148141 (high, CVSS 7.5) in Pydantic AI Harness and GHSA-8wv7-r664-7594 (high, CVSS 7.8) in the MCP project's reference git server.
 
 ### What is ToolEffectBench?
 

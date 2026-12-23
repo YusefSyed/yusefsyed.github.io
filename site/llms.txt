@@ -8,7 +8,7 @@ Quick facts:
 - Focus: AI red teaming, AI agent security, LLM security, prompt injection, LLM evaluation (evals)
 - Roles sought: security engineer, evals engineer, AI red team engineer or AI safety research engineer; also RL environment and agent infrastructure roles
 - Open source: 33 pull requests merged or landed in 17 outside repos, including Google ADK, NVIDIA, Hugging Face transformers and Microsoft PyRIT
-- Security research: four published advisories, each with shared credit: CVE-2026-148141, high (CVSS 7.5), in Pydantic AI Harness (https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw); high (CVSS 7.8) in the MCP project's reference git server (https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594); medium (CVSS 5.3) in FastMCP (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2); high in FastMCP (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93). 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects, 8 accepted by maintainers (3 rated high) and four published as of 17 December 2026
+- Security research: five published advisories (credit shared on the first four): CVE-2026-148141, high (CVSS 7.5), in Pydantic AI Harness (https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw); high (CVSS 7.8) in the MCP project's reference git server (https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594); medium (CVSS 5.3) in FastMCP (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2); high in FastMCP (https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93); high in mcp-ssh-manager, sole credited reporter (https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-5cpg-vc9p-rf7p). Maintainers have accepted 9 more, not public yet, as of 23 December 2026
 - Location: Toronto, Ontario, Canada
 - Work authorization: U.S. and Canadian citizen; no visa sponsorship needed
 - Available from: January 2027 (as a paid intern or contractor at a startup, anywhere in the U.S., on-site or remote); also open to Summer 2027 internships
@@ -24,11 +24,11 @@ Quick facts:
 
 ## Work and projects
 
-- Silmaril (YC): AI Red-Team Engineer, part-time, November 2026 to present. Red-teamed an enterprise SaaS company's multi-agent AI workflow platform with one teammate for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats) for prompt injection, data exfiltration and audit-trail accuracy; client and findings confidential.
+- Silmaril (YC): AI Red-Team Engineer, part-time, November 2026 to present. Red-teamed an enterprise SaaS company's multi-agent AI workflow platform with one teammate for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats) for prompt injection, data exfiltration and audit-trail accuracy; client unnamed; the résumé lists some findings.
 - [ToolEffectBench](https://github.com/YusefSyed/tool-effect-bench): benchmark that scores prompt injection on tool-using LLM agents by what the agent changed in a network-less sandbox's database, not by its transcript. 17 models, 5,628 scored runs. Python, Inspect AI, Docker.
 - [Scopehaven](https://scopehaven.dev): CLI and GitHub Action that catches an AI agent acting on the wrong account, tenant or refund, judged from the app's own records.
 - [Scopehaven open edition](https://github.com/YusefSyed/scopehaven-oss): Node.js, Apache-2.0, v0.7.0. On its own synthetic test app the vulnerable build fails 26 of 44 checks and the repaired build passes 44 of 44.
-- [effect-tracer](https://github.com/YusefSyed/effect-tracer): a Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain. In seccomp mode it caught 19 of 20 seeded bypasses at 1.1 to 1.9x overhead, with 0 false events in 30 clean runs. Rust, Linux ptrace/seccomp, Ed25519.
+- [effect-tracer](https://github.com/YusefSyed/effect-tracer): a Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain. In seccomp mode it recorded 19 of 20 planted test actions, with 0 false events in 30 clean runs of one test script. Rust, Linux ptrace/seccomp, Ed25519.
 - [Providence](https://devpost.com/software/providence-tn6m4h): 1st Place, Aramco Americas Best Beginner Hack, Hack the North 2026. Swift, team of four.
 
 ## Papers

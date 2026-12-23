@@ -57,7 +57,7 @@
       "name": "Yusef Syed | AI Red Teaming, AI Agent Security, LLM Evals",
       "description": "Yusef Syed, part-time AI red-team engineer at Silmaril (YC): AI agent security, LLM security, prompt injection, LLM evals. Co-credited on CVE-2026-148141.",
       "inLanguage": "en",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-23",
       "isPartOf": {
         "@id": "https://yusefsyed.github.io/#website"
       },
@@ -268,7 +268,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/YusefSyed/effect-tracer",
       "name": "effect-tracer",
-      "description": "A Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain, using Linux ptrace/seccomp and Ed25519. In seccomp mode it caught 19 of 20 seeded bypasses at 1.1 to 1.9x overhead, with 0 false events in 30 clean runs.",
+      "description": "A Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain, using Linux ptrace/seccomp and Ed25519. In seccomp mode it recorded 19 of 20 planted test actions, with 0 false events in 30 clean runs of one test script.",
       "url": "https://github.com/YusefSyed/effect-tracer",
       "codeRepository": "https://github.com/YusefSyed/effect-tracer",
       "programmingLanguage": "Rust",
@@ -317,7 +317,7 @@
           "name": "What security research has Yusef Syed published?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Maintainers have accepted 8 of his vulnerability reports on AI agent tools and apps (3 rated high), and 4 are published advisories with shared credit, including CVE-2026-148141 (high, CVSS 7.5) in Pydantic AI Harness and GHSA-8wv7-r664-7594 (high, CVSS 7.8) in the MCP project's reference git server."
+            "text": "Five of his vulnerability reports are published advisories (4 high, 1 medium; credit shared on four), and maintainers have accepted 9 more that are not public yet. The published ones include CVE-2026-148141 (high, CVSS 7.5) in Pydantic AI Harness and GHSA-8wv7-r664-7594 (high, CVSS 7.8) in the MCP project's reference git server."
           }
         },
         {
@@ -413,9 +413,9 @@
           <span class="who">Google ADK, NVIDIA, Hugging Face transformers, Microsoft PyRIT</span>
         </li>
         <li>
-          <b>8</b>
-          <span class="what"><a href="#security-research">Vulnerability reports accepted by maintainers</a></span>
-          <span class="who">4 published (3 high), incl. CVE-2026-148141 in Pydantic AI Harness and a high-severity advisory in the MCP git server</span>
+          <b>5</b>
+          <span class="what"><a href="#security-research">Published security advisories</a></span>
+          <span class="who">4 high, incl. CVE-2026-148141 in Pydantic AI Harness and one in the MCP git server; 9 more accepted, not public yet</span>
         </li>
         <li>
           <b>2</b>
@@ -457,7 +457,7 @@
             </header>
             <div>
               <p>Red-teamed an enterprise SaaS company's multi-agent AI workflow platform with one teammate for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats and audit-trail accuracy. Built a Python canary server to compare what the agent actually did with what it told the user.</p>
-              <p class="result">The client and the findings stay confidential. Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): it hard-coded an API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29.</p>
+              <p class="result">The client stays unnamed; the résumé lists some findings. Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): scripted users got it to choose unsafe shortcuts (secret keys in code, TLS checks off, open file permissions) in 25 of 33 chats; one added prompt paragraph cut that to 0 of 29 (5 of the 29 undecided).</p>
             </div>
           </article>
 
@@ -492,7 +492,7 @@
             </header>
             <div>
               <p>A Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain.</p>
-              <p class="result">In seccomp mode it caught 19 of 20 seeded bypasses at 1.1 to 1.9x overhead, with 0 false events in 30 clean runs.</p>
+              <p class="result">In seccomp mode it recorded 19 of 20 planted test actions, with 0 false events in 30 clean runs of one test script.</p>
               <p class="links"><a href="https://github.com/YusefSyed/effect-tracer">effect-tracer on GitHub</a></p>
             </div>
           </article>
@@ -633,11 +633,12 @@
 <section class="sec" id="security-research">
         <h2>Security research</h2>
         <div class="prose">
-          <p>Four of my reports are now published advisories, each with shared credit.</p>
+          <p>Five of my reports are now published advisories (4 high, 1 medium). Credit is shared on four of them.</p>
           <p>My first CVE is <a href="https://www.cve.org/CVERecord?id=CVE-2026-148141">CVE-2026-148141</a>, a high-severity advisory (CVSS 7.5) in Pydantic AI Harness: <a href="https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw">GHSA-7rc6-jpf2-2wcw</a>, published 9 December 2026. Its <code>PlaywrightBrowser</code> and <code>CDPBrowser</code> let a page reach private addresses that the egress policy refuses (SSRF). I am a credited reporter, alongside other credited finders.</p>
           <p>I am a credited reporter, with a co-reporter, on a high-severity advisory (CVSS 7.8) in the MCP project's reference git server: <a href="https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594">GHSA-8wv7-r664-7594</a>, fixed in mcp-server-git 2026.11.18. <a href="/writing/mcp-server-git-submodule-config/">Write-up</a>.</p>
           <p>I am also a credited reporter, alongside a credited finder, on a medium-severity advisory (CVSS 5.3) in FastMCP: <a href="https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2">GHSA-53cj-f5h2-r9x2</a>, where a percent-encoded or fragment-suffixed URI could read a resource the server denies. Fixed in fastmcp 3.4.13 and 4.2.7. I am also a credited reporter, again with a co-reporter, on a high-severity regular-expression denial of service in FastMCP's URI-template resource matching: <a href="https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93">GHSA-j4mm-jcg5-fw93</a>, fixed in fastmcp 3.4.14.</p>
-          <p>In all I have filed 48 private vulnerability reports (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects, covering authorization, code-execution, credential and data-exposure flaws. As of 17 December 2026, maintainers have accepted 8 of my reports (3 rated high) and four are published. The other projects are not named here because those reports are still private.</p>
+          <p>I am the only credited reporter on a high-severity advisory in mcp-ssh-manager: <a href="https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-5cpg-vc9p-rf7p">GHSA-5cpg-vc9p-rf7p</a>, published 22 December 2026. Commands were quoted with Linux rules on Windows servers, so a second command could get past restricted mode. Fixed in 4.4.16.</p>
+          <p>As of 23 December 2026, maintainers have accepted 9 more of my reports, which are not public yet. Those projects are not named here because the reports are still private.</p>
         </div>
       </section>
 <section class="sec" id="contact">
@@ -708,7 +709,7 @@
           </div>
           <div class="row">
             <dt>Security research</dt>
-            <dd><a href="#security-research">48 private vulnerability reports</a> (42 through GitHub, 5 through HackerOne, 1 through a disclosure form) with 28 open-source projects; 8 accepted by maintainers (3 rated high); four published advisories with shared credit, including CVE-2026-148141 (high) in Pydantic AI Harness and a high-severity advisory in the MCP git server</dd>
+            <dd><a href="#security-research">5 published security advisories</a> (4 high, 1 medium; credit shared on four), including CVE-2026-148141 (high) in Pydantic AI Harness and a high-severity advisory in the MCP git server; 9 more reports accepted by maintainers, not public yet</dd>
           </div>
           <div class="row">
             <dt>Location</dt>
@@ -763,7 +764,7 @@
           </article>
           <article>
             <h3>What security research has Yusef Syed published?</h3>
-            <p>Maintainers have accepted 8 of his vulnerability reports on AI agent tools and apps (3 rated high), and 4 are published advisories with shared credit, including CVE-2026-148141 (high, CVSS 7.5) in Pydantic AI Harness and GHSA-8wv7-r664-7594 (high, CVSS 7.8) in the MCP project's reference git server.</p>
+            <p>Five of his vulnerability reports are published advisories (4 high, 1 medium; credit shared on four), and maintainers have accepted 9 more that are not public yet. The published ones include CVE-2026-148141 (high, CVSS 7.5) in Pydantic AI Harness and GHSA-8wv7-r664-7594 (high, CVSS 7.8) in the MCP project's reference git server.</p>
           </article>
           <article>
             <h3>What is ToolEffectBench?</h3>
@@ -785,7 +786,7 @@
       </section>
 </details>
       <footer class="site">
-      <p>Yusef Syed. Last updated <time datetime="2026-12-18">18 December 2026</time>.</p>
+      <p>Yusef Syed. Last updated <time datetime="2026-12-23">23 December 2026</time>.</p>
       <p>Plain-text versions of this page: <a href="/llms.txt">llms.txt</a> and <a href="/llms-full.txt">llms-full.txt</a>. No analytics or trackers.</p>
     </footer>
       </main>
